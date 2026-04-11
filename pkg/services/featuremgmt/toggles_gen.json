@@ -4111,6 +4111,22 @@
     },
     {
       "metadata": {
+        "name": "pdfTablesFrontend",
+        "resourceVersion": "1775915887112",
+        "creationTimestamp": "2026-04-11T13:24:30Z",
+        "annotations": {
+          "grafana.app/updatedTimestamp": "2026-04-11 13:58:07.112445 +0000 UTC"
+        }
+      },
+      "spec": {
+        "description": "Enables frontend-rendered table appendix pages in PDF reports",
+        "stage": "experimental",
+        "codeowner": "@grafana/grafana-operator-experience-squad",
+        "expression": "false"
+      }
+    },
+    {
+      "metadata": {
         "name": "perPanelFiltering",
         "resourceVersion": "1771434338561",
         "creationTimestamp": "2025-12-08T16:18:04Z"

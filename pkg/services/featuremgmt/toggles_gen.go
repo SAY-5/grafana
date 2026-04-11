@@ -255,6 +255,10 @@ const (
 	// Enables generating table data as PDF in reporting
 	FlagPdfTables = "pdfTables"
 
+	// FlagPdfTablesFrontend
+	// Enables frontend-rendered table appendix pages in PDF reports
+	FlagPdfTablesFrontend = "pdfTablesFrontend"
+
 	// FlagReportRenderBinding
 	// Enables render binding support for report rendering
 	FlagReportRenderBinding = "reportRenderBinding"

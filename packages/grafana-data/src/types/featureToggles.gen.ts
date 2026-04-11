@@ -459,6 +459,11 @@ export interface FeatureToggles {
   */
   pdfTables?: boolean;
   /**
+  * Enables frontend-rendered table appendix pages in PDF reports
+  * @default false
+  */
+  pdfTablesFrontend?: boolean;
+  /**
   * Enable v2 dashboard layout support in reports (auto-grid, tabs, rows)
   * @default false
   */
